@@ -1,0 +1,11 @@
+footer {
+  background-color: #fdf6e3;  /* off-cream to continue color */
+  text-align: center;
+  padding: 20px;
+  font-family: 'Georgia', serif;
+  color: #f4a8b1;  /* soft pink to match the color of pigs */
+  font-style: italic;              
+  font-size: 1.1em;
+  margin-top: 20px;
+  border-top: 2px dashed #d9cbb0;  /* top border to separate footer */
+}

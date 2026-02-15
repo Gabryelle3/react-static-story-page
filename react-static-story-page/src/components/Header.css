@@ -1,0 +1,12 @@
+header {
+  background-color: #fdf6e3; /* off-cream background */
+  text-align: center;
+  padding: 30px;
+  font-family: 'Georgia', serif; /* giving it a classic storybook font */
+  color: #5a3e2b; /* warm brown text for contrast and vintage vibes*/
+}
+header h1 {
+  border-bottom: 3px solid #f4a8b1;
+  display: inline-block;
+  padding-bottom: 5px;
+}

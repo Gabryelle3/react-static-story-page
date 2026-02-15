@@ -1,0 +1,14 @@
+main {
+  background-color: #fdf6e3;       /* off-cream background */
+  padding: 30px 50px;              /* space inside the box */
+  font-family: 'Georgia', serif;   /* classic storybook font */
+  color: #5a3e2b;                  /* warm brown text */
+  line-height: 1.7;                /* easier to read */
+  text-align: center;               /* centers all text */
+  max-width: 800px;                 /* keeps it readable */
+  margin: 20px auto;                /* centers the box on the page */
+}
+
+p {
+  margin-bottom: 18px;             /* space between paragraphs */
+}
